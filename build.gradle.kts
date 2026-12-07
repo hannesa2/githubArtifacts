@@ -9,7 +9,7 @@ val h2_version: String by project
 plugins {
     kotlin("jvm") version "2.4.21"
     id("io.ktor.plugin") version "3.6.1"
-    id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21"
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
 }
 
 group = "hannes.info"
